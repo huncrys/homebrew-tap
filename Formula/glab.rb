@@ -2,8 +2,8 @@ class Glab < Formula
   desc "Open-source GitLab command-line tool"
   homepage "https://gitlab.com/gitlab-org/cli"
   url "https://gitlab.com/gitlab-org/cli.git",
-    tag:      "v1.133.0",
-    revision: "093bdd1b82d84dd066eefc9fac91d382e3128899"
+    tag:      "v1.141.0",
+    revision: "891223a45848a277aa6baec87b1dfaa1a336a5c3"
   license "MIT"
   head "https://gitlab.com/gitlab-org/cli.git", branch: "main"
 
@@ -20,7 +20,7 @@ class Glab < Formula
   # https://oaklab.hu/oaklab/glab-patches
   resource "patches" do
     url "https://oaklab.hu/oaklab/glab-patches.git",
-        revision: "97b0f6e43633deb04c35d015ff2f29c1fa8c329d"
+        revision: "bc05d775e33d9e8839197d73a5e485a9fe067c1b"
   end
 
   def install
