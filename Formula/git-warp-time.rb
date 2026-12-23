@@ -10,6 +10,15 @@ class GitWarpTime < Formula
     strategy :github_latest
   end
 
+  bottle do
+    root_url "https://ghcr.io/v2/huncrys/tap"
+    rebuild 2
+    manifest_sha256 "50be5ed8fa28baff7bafab971d363950aab6998e5e4eff6d212045573ee9061f"
+    sha256 cellar: :any, arm64_golden_gate: "6369a8d8865d4949c7967e95f219aa50abdc497ba09c543a06d730307be7a519"
+    sha256 cellar: :any, arm64_linux:       "58ecaf84c50516411f1723dc428eaa13e192a860a352cade640761a1a571d541"
+    sha256 cellar: :any, x86_64_linux:      "51950b2aec407c8c93dff16c38238595661e7b2da96ed6f054057c857577c64f"
+  end
+
   head do
     url "https://github.com/alerque/git-warp-time.git", branch: "master"
 
