@@ -6,6 +6,15 @@ class Chglog < Formula
   license "MIT"
   head "https://github.com/goreleaser/chglog.git", branch: "main"
 
+  bottle do
+    root_url "https://ghcr.io/v2/huncrys/tap"
+    rebuild 1
+    manifest_sha256 "df960ffee57fd1ab5a6e1ee0667b4cdd16c43337749fa152ce2791238f7968f8"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "51342d468c648a310112d4e24e6abc90c9f5d3745b3d6a2b9a831d0d149c4932"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "de0e55add51abf54ed20c4f68976bb2373b3c23f1f2169faec714b6c4a954444"
+    sha256 cellar: :any,                 x86_64_linux:      "179ff11c556aa34c9c0accfd046296270cc1b6c1fea1ae26f80f9d9de2b9dbdb"
+  end
+
   depends_on "homebrew/core/go" => :build
 
   def install
