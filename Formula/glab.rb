@@ -7,14 +7,6 @@ class Glab < Formula
   license "MIT"
   head "https://gitlab.com/gitlab-org/cli.git", branch: "main"
 
-  bottle do
-    root_url "https://ghcr.io/v2/huncrys/tap"
-    manifest_sha256 "d2b340c217432706072f5230c40e0ada1f097a15ce563fa93aab466d9d65e1b7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "139aa0256d24d3c43223c8bd30adffcd9452dcab98dfaacd4ba137e63e4e14bf"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "1d567ab31b892a37da78735903c95a498a42c25d8d3596107a49d3e0c07a078d"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "17631690137408a4349068be3bc8276f1a386f6c785a45860fff34ba3d5ddc73"
-  end
-
   depends_on "go" => :build
 
   # https://oaklab.hu/oaklab/glab-patches
