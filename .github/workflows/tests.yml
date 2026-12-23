@@ -15,7 +15,6 @@ jobs:
     strategy:
       matrix:
         os:
-          - macos-26
           # macOS 27 arm64; there is no macos-27 label yet
           - xcode-27
         include:
