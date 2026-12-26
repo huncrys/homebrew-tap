@@ -40,7 +40,7 @@ jobs:
           cask: false
 
       - name: Configure Git user
-        uses: Homebrew/actions/git-user-config@9938643fc0d849caeb9950072e7d54294e160eb2 # 2026.12.14.1
+        uses: Homebrew/actions/git-user-config@adc387859055a3361ce97cd8b835d79563269a3f # 2026.12.21.1
         with:
           username: ${{ (github.event_name == 'workflow_dispatch' && github.actor) || 'BrewTestBot' }}
 
